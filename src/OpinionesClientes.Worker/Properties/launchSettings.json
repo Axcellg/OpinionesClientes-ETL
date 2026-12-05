@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "Todos (appsettings)": {
+      "commandName": "Project",
+      "dotnetRunMessages": true
+    },
+    "CargaTransaccional": {
+      "commandName": "Project",
+      "commandLineArgs": "--proceso CargaTransaccional"
+    },
+    "CargaDimensiones": {
+      "commandName": "Project",
+      "commandLineArgs": "--proceso CargaDimensiones"
+    },
+    "CargaFacts": {
+      "commandName": "Project",
+      "commandLineArgs": "--proceso CargaFacts"
+    }
+  }
+}

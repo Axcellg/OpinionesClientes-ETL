@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-OpinionesClientes.Worker-f6613235-5ca3-4a1d-899e-6b8d9e816130</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OpinionesClientes.Application\OpinionesClientes.Application.csproj" />
+    <ProjectReference Include="..\OpinionesClientes.Infrastructure\OpinionesClientes.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
