@@ -76,6 +76,7 @@ Usa autenticación de Windows. Cambie `Server` si su instancia tiene otro nombre
 | 4 | `03_DW.sql` | `dw.EtlControl`, vista de origen y procedimientos de dimensiones. |
 | 5 | `02_Validacion_Transaccional.sql` | Consultas de validación de la carga transaccional. |
 | 6 | `04_Validacion_DW.sql` | Consultas de validación del DW. |
+| 7 | `05_Vista_PowerBI.sql` | Vista `dw.vw_PowerBI_Opiniones` para el tablero de Power BI. |
 | - | `Prueba_Incremental.sql` | Inserta 3 opiniones en `dbo` para probar la carga incremental de facts. |
 | - | `Reinicio_Datos.sql` | Vacía las filas cargadas de `stg`, `dbo` y `dw` sin borrar tablas. |
 
@@ -100,3 +101,7 @@ Prueba de la carga incremental:
 2. `CargaFacts` otra vez: 0 insertados.
 3. Ejecutar `Database/Prueba_Incremental.sql` y luego `CargaFacts`: entran solo las 3 opiniones nuevas.
 4. Opcional: `-- --proceso CargaFacts --Etl:IgnorarMarca true` lee todo sin la marca y la clave única descarta las 409 filas.
+
+## Evidencias
+
+La carpeta `Evidencias` tiene las capturas de pantalla de las ejecuciones y consultas, y en `Evidencias/logs` la salida de consola de cada ejecución.
