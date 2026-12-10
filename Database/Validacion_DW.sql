@@ -38,7 +38,7 @@ LEFT JOIN dw.Dim_Fuente fu      ON fu.FuenteKey = f.FuenteKey
 LEFT JOIN dw.Dim_Sentimiento s  ON s.SentimientoKey = f.SentimientoKey
 LEFT JOIN dw.Dim_Evento e       ON e.EventoKey = f.EventoKey;
 
--- D3. Duplicados en la tabla de hechos (debe dar 0 en ambas columnas).
+-- D3. Duplicados en la tabla de hechos (las tres columnas deben dar 0).
 SELECT
     (SELECT COUNT(*) FROM (SELECT FuenteKey, IdOpinionOrigen FROM dw.Fact_Opiniones
                            GROUP BY FuenteKey, IdOpinionOrigen HAVING COUNT(*) > 1) x) AS DuplicadosPorFuenteYOrigen,
